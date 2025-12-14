@@ -41,7 +41,7 @@
     "jsonwebtoken": "^9.0.2",
     "jwt-decode": "^4.0.0",
     "lexical": "^0.33.1",
-    "next": "15.3.5",
+    "next": "15.3.8",
     "next-sanity": "^9.12.3",
     "pdfjs-dist": "^5.4.54",
     "react": "^19.0.0",
